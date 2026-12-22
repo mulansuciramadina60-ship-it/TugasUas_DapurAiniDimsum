@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="190" viewBox="0 0 520 190">
+<rect width="520" height="190" rx="24" fill="#fffdf8"/>
+<circle cx="88" cy="88" r="67" fill="#553a2b"/>
+<text x="88" y="108" text-anchor="middle" font-family="Georgia,serif" font-size="58" font-weight="bold" fill="#fffdf8">DA</text>
+<text x="178" y="82" font-family="Georgia,serif" font-size="43" fill="#553a2b">Dimsum <tspan font-weight="bold">Aini</tspan></text>
+<text x="180" y="119" font-family="Arial,sans-serif" font-size="16" letter-spacing="5" fill="#d97838">HOMEMADE WITH LOVE</text>
+<path d="M180 139 H475" stroke="#d97838" stroke-width="3" stroke-linecap="round"/>
+</svg>
